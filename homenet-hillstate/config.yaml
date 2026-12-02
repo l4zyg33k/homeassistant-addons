@@ -1,17 +1,17 @@
-name: HomeNetwork for Hillstate
+name: HomeNetwork for Godeok Arteon
 version: "1.3.0"
 slug: yogyui_homenet_hillstate
-description: RS-485 based HomeNetwork for Hillstate (Hyundai HT)
+description: RS-485 based HomeNetwork for Godeok Arteon (Hyundai HT)
 arch:
   - armhf
   - armv7
   - aarch64
   - amd64
   - i386
-image: yogyui/ha-addon-{arch}-homenet-hillstate
+image: ghcr.io/l4zyg33k/homenet-hillstate
 init: false
 startup: application
-url: https://github.com/YOGYUI/homeassistant-addons/tree/main/homenet-hillstate
+url: https://github.com/l4zyg33k/homeassistant-addons/tree/main/homenet-hillstate
 ingress: true
 ingress_port: 7929
 ingress_entry: /
@@ -22,7 +22,7 @@ uart: true
 usb: true
 gpio: true
 panel_icon: mdi:home-automation
-panel_title: YOGYUI-HILLSTATE
+panel_title: ARTEON-HOMENET
 panel_admin: false
 map:
   - addon_config:rw

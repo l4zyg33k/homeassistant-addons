@@ -11,9 +11,7 @@ RUN apk add --update --no-cache \
 
 # clone repository from GitHub
 RUN mkdir -p /repos/yogyui
-RUN git clone https://github.com/YOGYUI/HomeNetwork.git /repos/yogyui/HomeNetwork
-COPY patch_discovery.py /tmp/patch_discovery.py
-RUN python3 /tmp/patch_discovery.py && rm /tmp/patch_discovery.py
+RUN git clone https://github.com/l4zyg33k/HomeNetwork.git /repos/yogyui/HomeNetwork
 WORKDIR /repos/yogyui/HomeNetwork/Hillstate-Gwanggyosan
 RUN git config pull.rebase true
 
